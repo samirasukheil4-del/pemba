@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civics · Culture: Definition & Importance</title>
+  <!-- Google Font & clean base -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f6f3f0;  /* warm neutral */
+      color: #1e1e2a;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .civics-card {
+      max-width: 1200px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 2.5rem;
+      box-shadow: 0 25px 50px -10px rgba(0, 0, 0, 0.15);
+      padding: 2.8rem 2.5rem;
+      transition: all 0.2s ease;
+      border: 1px solid rgba(230, 215, 200, 0.3);
+    }
+
+    /* header */
+    .civics-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 2.2rem;
+      border-bottom: 3px solid #d4c5b2;
+      padding-bottom: 1.2rem;
+    }
+
+    .civics-header h1 {
+      font-weight: 700;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+      color: #2c241e;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .civics-header h1 small {
+      font-weight: 400;
+      font-size: 1rem;
+      color: #6b5d52;
+      margin-left: 0.5rem;
+      background: #ede7e1;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      letter-spacing: 0.3px;
+    }
+
+    .civics-subhead {
+      font-size: 1rem;
+      color: #5a4d42;
+      background: #f1ebe6;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 500;
+      margin-left: auto;
+      white-space: nowrap;
+    }
+
+    /* grid layout */
+    .culture-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      margin-top: 0.8rem;
+    }
+
+    /* shared panel style */
+    .panel {
+      background: #fcfaf8;
+      border-radius: 2rem;
+      padding: 2rem 1.8rem;
+      box-shadow: inset 0 1px 3px rgba(0,0,0,0.02), 0 8px 20px -12px rgba(0,0,0,0.08);
+      border: 1px solid #ece3db;
+      transition: 0.2s;
+    }
+
+    .panel:hover {
+      border-color: #cdbcaa;
+      background: #fefcfb;
+    }
+
+    .panel-title {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 1.7rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #2c241e;
+      border-bottom: 2px dashed #dccfc4;
+      padding-bottom: 0.9rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .panel-title span {
+      background: #dccfc4;
+      color: #2c241e;
+      width: 2.4rem;
+      height: 2.4rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 60px;
+      font-size: 1.3rem;
+    }
+
+    .definition-block p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #2f2924;
+      margin-bottom: 1.4rem;
+    }
+
+    .definition-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-box {
+      background: #eee7e0;
+      padding: 1.3rem 1.6rem;
+      border-radius: 1.2rem;
+      margin: 1.2rem 0 0.6rem 0;
+      border-left: 5px solid #b29a86;
+      font-style: italic;
+      color: #2f261f;
+      font-weight: 450;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+
+    .highlight-box strong {
+      font-style: normal;
+      font-weight: 600;
+      color: #1f1712;
+    }
+
+    /* importance list */
+    .importance-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .importance-list li {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 1rem 0.2rem;
+      border-bottom: 1px solid #ede5dd;
+      font-size: 1.05rem;
+      line-height: 1.5;
+      color: #2b241f;
+    }
+
+    .importance-list li:last-child {
+      border-bottom: none;
+    }
+
+    .imp-icon {
+      font-size: 1.8rem;
+      min-width: 2.6rem;
+      text-align: center;
+      color: #7a6454;
+      background: #ede5dd;
+      border-radius: 50px;
+      width: 2.6rem;
+      height: 2.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .imp-text {
+      padding-top: 0.1rem;
+    }
+
+    .imp-text strong {
+      font-weight: 600;
+      color: #382e27;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .imp-text span {
+      color: #463b33;
+    }
+
+    /* civic quote */
+    .civic-quote {
+      margin-top: 2.5rem;
+      background: #e7dfd7;
+      border-radius: 2rem;
+      padding: 1.6rem 2.2rem;
+      text-align: center;
+      font-weight: 500;
+      color: #1f1915;
+      border: 1px solid #d4c2b2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.8rem 1.5rem;
+    }
+
+    .civic-quote q {
+      font-size: 1.2rem;
+      font-style: italic;
+      quotes: "“" "”" "‘" "’";
+      color: #241e19;
+    }
+
+    .civic-quote q::before {
+      content: "“";
+      font-size: 1.6rem;
+      color: #7a6454;
+    }
+    .civic-quote q::after {
+      content: "”";
+      font-size: 1.6rem;
+      color: #7a6454;
+    }
+
+    .civic-quote .attribution {
+      font-weight: 400;
+      color: #4d4037;
+      background: #d6c8bb;
+      padding: 0.2rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.95rem;
+    }
+
+    /* responsive */
+    @media (max-width: 800px) {
+      .civics-card {
+        padding: 1.8rem 1.2rem;
+      }
+      .culture-grid {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+      }
+      .civics-header {
+        flex-wrap: wrap;
+      }
+      .civics-header h1 {
+        font-size: 1.8rem;
+      }
+      .civics-subhead {
+        margin-left: 0;
+        font-size: 0.9rem;
+      }
+      .panel-title {
+        font-size: 1.5rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .civics-card {
+        padding: 1.2rem 0.8rem;
+        border-radius: 1.8rem;
+      }
+      .panel {
+        padding: 1.5rem 1rem;
+      }
+      .highlight-box {
+        padding: 1rem;
+      }
+      .imp-icon {
+        width: 2.2rem;
+        height: 2.2rem;
+        font-size: 1.4rem;
+        min-width: 2.2rem;
+      }
+    }
+
+    /* extra touch: definition strong */
+    .def-highlight {
+      background: #e5d8ce;
+      padding: 0.1rem 0.5rem;
+      border-radius: 12px;
+      font-weight: 500;
+      color: #1f1712;
+    }
+  </style>
+</head>
+<body>
+  <div class="civics-card">
+    <!-- header -->
+    <div class="civics-header">
+      <h1>
+        🏛️ Civics
+        <small>culture</small>
+      </h1>
+      <div class="civics-subhead">definition · importance</div>
+    </div>
+
+    <!-- main grid: definition + importance -->
+    <div class="culture-grid">
+      <!-- definition panel -->
+      <div class="panel definition-block">
+        <div class="panel-title">
+          <span>📖</span> Definition
+        </div>
+        <p>
+          <strong class="def-highlight">Culture</strong> is the complex whole of 
+          <strong>knowledge, beliefs, arts, morals, laws, customs</strong>, and 
+          any other capabilities and habits acquired by humans as members of society.
+        </p>
+        <p>
+          It includes <strong>language, traditions, rituals, values, norms, 
+          and material objects</strong> that shape the way people live, think, 
+          and relate to one another. Culture is both <strong>learned</strong> 
+          and <strong>shared</strong> — passed from generation to generation 
+          through social interaction.
+        </p>
+        <div class="highlight-box">
+          <strong>🔍 Civic lens:</strong> Culture is the <strong>social fabric</strong> 
+          that gives meaning to citizenship. It shapes how we participate, 
+          how we govern, and how we build inclusive communities.
+        </div>
+        <p style="margin-top: 1rem; font-size: 1rem; color: #4f4036;">
+          <span style="background: #e3d8cf; padding: 0.2rem 0.6rem; border-radius: 30px;">🏷️</span> 
+          <em>“Culture is the widening of the mind and of the spirit.”</em> — Jawaharlal Nehru
+        </p>
+      </div>
+
+      <!-- importance panel -->
+      <div class="panel">
+        <div class="panel-title">
+          <span>⚡</span> Importance
+        </div>
+        <ul class="importance-list">
+          <li>
+            <div class="imp-icon">🧭</div>
+            <div class="imp-text">
+              <strong>Identity & belonging</strong>
+              <span>Culture gives individuals and groups a sense of self, roots, and community. It anchors civic identity and fosters solidarity.</span>
+            </div>
+          </li>
+          <li>
+            <div class="imp-icon">🤝</div>
+            <div class="imp-text">
+              <strong>Social cohesion</strong>
+              <span>Shared cultural values and practices create trust, reduce conflict, and enable cooperation — essential for any healthy democracy.</span>
+            </div>
+          </li>
+          <li>
+            <div class="imp-icon">📜</div>
+            <div class="imp-text">
+              <strong>Continuity & heritage</strong>
+              <span>Culture preserves collective memory and transmits wisdom, history, and civic virtues across generations.</span>
+            </div>
+          </li>
+          <li>
+            <div class="imp-icon">🌍</div>
+            <div class="imp-text">
+              <strong>Diversity & innovation</strong>
+              <span>Cultural exchange sparks creativity, adaptation, and resilience. A vibrant culture enriches civic life and public discourse.</span>
+            </div>
+          </li>
+          <li>
+            <div class="imp-icon">⚖️</div>
+            <div class="imp-text">
+              <strong>Ethical foundation</strong>
+              <span>Culture informs our moral compass, justice, and human rights. It shapes the civic values that guide laws and institutions.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- footer quote / civic connection -->
+    <div class="civic-quote">
+      <q>Culture is the name for what people are interested in, their thoughts, their models, the books they read and the speeches they hear</q>
+      <span class="attribution">— Walter Lippmann</span>
+    </div>
+    <div style="margin-top: 1.2rem; text-align: right; font-size: 0.9rem; color: #685a4e; border-top: 1px solid #e3d7cd; padding-top: 1.2rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.3rem;">
+      <span>🧑‍🏫 civics · culture as a pillar of citizenship</span>
+      <span style="background: #ede5dd; padding: 0.1rem 1rem; border-radius: 30px;">definition · importance</span>
+    </div>
+  </div>
+</body>
+</html>
